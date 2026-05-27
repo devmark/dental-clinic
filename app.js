@@ -1425,7 +1425,7 @@ Dentiva.templates = {
             <p>Access your electronic medical charts, review pending consultations, download signed digital prescriptions, and browse advanced dental health intelligence articles.</p>
           </div>
           <div style="font-size: 0.85rem; opacity: 0.8; font-weight: 600;">
-            Secure Medical Portal &bull; HIPAA Compliant SSL Environment
+            Secure Medical Portal &bull; HIPAA Compliant SSL Environment &bull; Designed By Subhajit
           </div>
         </div>
 
