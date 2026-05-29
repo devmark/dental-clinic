@@ -33,7 +33,7 @@ const Dentiva = {
         email: "doctor@dentiva.com",
         password: "doctor123",
         role: "doctor",
-        name: "Dr. Labanya",
+        name: "Dr. Dentist",
         phone: "+91 98765 43210",
         avatar: "LA",
         specialty: "Lead Orthodontist & Oral Surgeon",
@@ -80,7 +80,7 @@ const Dentiva = {
         patientName: "Subhajit Dey",
         patientPhone: "+91 98300 12345",
         doctorId: "usr_doc_1",
-        doctorName: "Dr. Labanya",
+        doctorName: "Dr. Dentist",
         dateTime: "2026-05-15T10:00",
         status: "approved",
         reason: "Regular Dental Checkup",
@@ -92,7 +92,7 @@ const Dentiva = {
         patientName: "Mark Smith",
         patientPhone: "+1 (555) 015-8855",
         doctorId: "usr_doc_1",
-        doctorName: "Dr. Labanya",
+        doctorName: "Dr. Dentist",
         dateTime: "2026-05-30T14:00",
         status: "approved",
         reason: "Root Canal Follow-up",
@@ -104,7 +104,7 @@ const Dentiva = {
         patientName: "Souvik Roy",
         patientPhone: "+91 94330 98765",
         doctorId: "usr_doc_1",
-        doctorName: "Dr. Labanya",
+        doctorName: "Dr. Dentist",
         dateTime: "2026-05-29T09:30",
         status: "pending",
         reason: "Wisdom Tooth Pain Consultation",
@@ -120,7 +120,7 @@ const Dentiva = {
         treatment: "Prophylaxis (Deep Scaling) & Composite Resin Filling",
         prescription: "Chlorhexidine Gluconate 0.12% Oral Rinse\n- Rinse 15ml twice daily (morning & night) after brushing for 7 days.\n\nIbuprofen 400mg tablets\n- Take 1 tablet every 6 hours as needed for post-treatment soreness (Max 4/day).",
         notes: "Deep pocket scaling on molar teeth. Caries excavated on tooth #14 and composite filling placed. Patient advised to floss daily and switch to a soft-bristled toothbrush.",
-        doctorName: "Dr. Labanya",
+        doctorName: "Dr. Dentist",
         attachments: [
           {
             name: "Initial_Panoramic_Xray.jpg",
@@ -135,7 +135,7 @@ const Dentiva = {
         title: "The Importance of Flossing: More Than Just Food Removal",
         summary: "Why flossing daily is critical for preventing aggressive gum disease and protecting your overall cardiovascular health.",
         content: "Many of us believe that flossing is simply a tool to remove food particles stuck between teeth. However, flossing plays a much deeper role in your oral hygiene regimen. Flossing reaches the plaque and harmful bacterial colonies that live beneath the gumline, which standard toothbrushes cannot touch.<br><br>If plaque is allowed to accumulate beneath the gums, it hardens into calculus (tartar) and leads to **Gingivitis**—characterized by bleeding gums and chronic inflammation. Left untreated, it evolves into **Periodontitis**, which leads to bone loss and tooth mobility. Research has also shown that chronic oral bacteria can enter the bloodstream and trigger inflammation in cardiovascular arteries, increasing heart disease risk. Make sure to floss at least once a day before going to bed!",
-        authorName: "Dr. Labanya",
+        authorName: "Dr. Dentist",
         authorRole: "DDS, Lead Orthodontist",
         date: "2026-05-20",
         readTime: "3 min read"
@@ -145,7 +145,7 @@ const Dentiva = {
         title: "Demystifying Root Canals: What to Truly Expect",
         summary: "Shattering the myths surrounding root canal therapy and why it is actually a virtually painless, tooth-saving procedure.",
         content: "The phrase 'root canal' has unfortunately become synonymous with dental discomfort. In modern dentistry, however, this perception is completely outdated. A root canal (endodontic treatment) is actually a highly sophisticated, virtually painless procedure designed specifically to **relieve** severe tooth pain and save your natural tooth from extraction.<br><br>When the dental pulp (containing nerves and blood vessels) becomes infected due to deep decay or trauma, it triggers excruciating throbbing pain. During a root canal, the doctor applies local anesthesia to completely numb the area, opens the tooth crown, cleans out the infected pulp cavity, sterilizes the canals, and seals them with a biocompatible material (gutta-percha). A crown is later placed to restore structural integrity. Don't fear the procedure—embrace it as the best way to save your tooth!",
-        authorName: "Dr. Labanya",
+        authorName: "Dr. Dentist",
         authorRole: "DDS, Lead Orthodontist",
         date: "2026-05-25",
         readTime: "4 min read"
@@ -306,7 +306,7 @@ const Dentiva = {
         patientName: Dentiva.state.user.name,
         patientPhone: Dentiva.state.user.phone,
         doctorId: "usr_doc_1", // Default clinic lead
-        doctorName: "Dr. Labanya",
+        doctorName: "Dr. Dentist",
         dateTime: targetDateTime,
         status: "pending",
         reason,
@@ -359,7 +359,7 @@ const Dentiva = {
         const statusText = status === 'approved' ? 'Approved' : 'Rejected';
         Dentiva.actions.addNotification(
           apt.patientId,
-          `Dr. Labanya has ${statusText.toLowerCase()} your appointment request for ${apt.dateTime.replace('T', ' ')}.`,
+          `Dr. Dentist has ${statusText.toLowerCase()} your appointment request for ${apt.dateTime.replace('T', ' ')}.`,
           'appointment'
         );
 
@@ -393,7 +393,7 @@ const Dentiva = {
       // Notify Patient
       Dentiva.actions.addNotification(
         patientId,
-        `A new medical record & prescription has been added to your EMR chart by Dr. Labanya.`,
+        `A new medical record & prescription has been added to your EMR chart by Dr. Dentist.`,
         'record'
       );
 
@@ -432,7 +432,7 @@ const Dentiva = {
         if (u.role === 'patient') {
           Dentiva.actions.addNotification(
             u.id,
-            `Dr. Labanya published a new article: "${title}". Read it in your blog view.`,
+            `Dr. Dentist published a new article: "${title}". Read it in your blog view.`,
             'record'
           );
         }
@@ -1474,7 +1474,7 @@ Dentiva.templates = {
               </div>
               <div class="quick-creds-grid" style="display: flex; flex-direction: column; gap: 8px;">
                 <button class="quick-btn" id="quick-login-doctor" style="display: flex; flex-direction: row; justify-content: space-between; align-items: center; width: 100%;">
-                  <span class="quick-role">Dr. Labanya (Doctor)</span>
+                  <span class="quick-role">Dr. Dentist (Doctor)</span>
                   <span class="quick-email">doctor@dentiva.com</span>
                 </button>
                 <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;">
